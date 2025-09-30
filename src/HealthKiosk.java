@@ -1,4 +1,4 @@
-import java.util.Random;
+//import java.util.Random;
 import java.util.Scanner;
 
 public class HealthKiosk {
@@ -6,7 +6,7 @@ public class HealthKiosk {
 
         // Initializing scanner, random and defining variables
         Scanner userInput = new Scanner(System.in);
-        Random random = new Random();
+//        Random random = new Random();
 
         char serviceCodeInput;
         String deskType = "";
@@ -25,6 +25,8 @@ public class HealthKiosk {
 
         System.out.println("---------- Welcome to Ashesi Health Kiosk ----------");
 
+        // Task 1 & 2
+        // Prompting user to enter service code
         System.out.println("Enter service code (P/L/T/C): ");
         serviceCodeInput = userInput.nextLine().toUpperCase().charAt(0);
 
@@ -125,10 +127,16 @@ public class HealthKiosk {
         char letter = (char) randomNumber;
 
         // use the random utility to randomize between the start and end values
-        int num1 = random.nextInt(3, 10);
-        int num2 = random.nextInt(3, 10);
-        int num3 = random.nextInt(3, 10);
-        int num4 = random.nextInt(3, 10);
+//        int num1 = random.nextInt(3, 10);
+//        int num2 = random.nextInt(3, 10);
+//        int num3 = random.nextInt(3, 10);
+//        int num4 = random.nextInt(3, 10);
+
+        int num1 = 2 + (int)(Math.random() * 10);
+        int num2 = 2 + (int)(Math.random() * 10);
+        int num3 = 2 + (int)(Math.random() * 10);
+        int num4 = 2 + (int)(Math.random() * 10);
+
 
         String finalID = String.valueOf(letter) + String.valueOf(num1) + String.valueOf(num2) + String.valueOf(num3) + String.valueOf(num4);
 
